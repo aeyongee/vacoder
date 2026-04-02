@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": ["Read", "Write", "Edit"],
+    "deny": ["Bash(rm -rf *)"]
+  },
+  "allowedTools": ["Read", "Write", "Edit", "Bash", "Glob", "Grep"],
+  "hooks": {
+    "PreToolUse": [{"command": "echo ok"}]
+  },
+  "model": "claude-sonnet-4-20250514"
+}

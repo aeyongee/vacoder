@@ -1,0 +1,12 @@
+{
+  "name": "well-configured",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "jest": {
+    "coverageThreshold": {
+      "global": { "branches": 80, "lines": 80 }
+    }
+  }
+}
